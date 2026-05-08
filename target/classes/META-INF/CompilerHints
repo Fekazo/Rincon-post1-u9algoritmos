@@ -1,0 +1,9 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,com/lab/PipelineBenchmark.forkJoin
+inline,com/lab/PipelineBenchmark.parallelStream
+inline,com/lab/PipelineBenchmark.sequential
+inline,com/lab/PipelineBenchmark.setup
